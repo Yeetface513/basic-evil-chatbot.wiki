@@ -1,0 +1,2 @@
+Welcome to the basic-evil-chatbot wiki!
+if you want to add to it just add to pairs or if you want to use training data (like from a json) chatGPT is probably helpful in showing you how to clean and tokenize data
